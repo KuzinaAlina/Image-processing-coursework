@@ -1,0 +1,15 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Данные и модели (скачиваются автоматически кодом)
+data/
+*.npz
+*.pth
+*.pt
+
+# Кеш Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
